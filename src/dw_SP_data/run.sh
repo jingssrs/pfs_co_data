@@ -5,7 +5,7 @@ set -e
 cd "$(dirname "$0")"
 
 # ---- settings ----
-RUN=sep2026                    # obslog run name (obslog/config_$RUN.json)
+RUN=june2026                    # obslog run name (obslog/config_$RUN.json)
 PROGRAM=S26A-OT02
 RELEASE=run29_December2026
 OUT_DIR=/lustre/work/jingjing.shi/PFS_SSP
