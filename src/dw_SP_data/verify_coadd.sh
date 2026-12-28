@@ -11,6 +11,7 @@ LOG=verify_dw_log/verify_coadd_$RELEASE.log
 for i in $(seq 1 $N_COADD); do
     f=${COADD_PATTERN//\{field\}/10091}
     f=${f//\{i\}/$i}
+    f=${f//\{run_short\}/${RELEASE%%_*}}
     f=$DIR/${f//\{release\}/$RELEASE}
 
     if [ ! -s $f ]; then

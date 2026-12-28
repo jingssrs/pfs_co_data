@@ -10,7 +10,7 @@ PROGRAM=S26A-OT02
 RELEASE=run29_December2026
 OUT_DIR=/lustre/work/jingjing.shi/PFS_SSP
 N_COADD=37                       # number of pfsCoadd files (different every run)
-COADD_PATTERN='pfsCoadd_PFS_brn_{run}_{field}_{i}_{release}.fits'
+COADD_PATTERN='pfsCoadd_PFS_brn_{run_short}_{field}_{i}_{release}.fits'
 
 CSV=../../obslog/processed/date_visit_id_$RUN.csv
 
